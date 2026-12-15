@@ -1,12 +1,15 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { CartModal } from "./components/CartModal";
+import { Craft } from "./components/Craft";
 import { CheckoutModal } from "./components/CheckoutModal";
+import { Footer } from "./components/Footer";
 import { Hero } from "./components/Hero";
 import { Marquee } from "./components/Marquee";
 import { MenuSection } from "./components/MenuSection";
 import { Navbar } from "./components/Navbar";
 import { Story } from "./components/Story";
+import { Visit } from "./components/Visit";
 import { useCart } from "./context/CartContext";
 import {
   FLAVORS,
@@ -99,6 +102,9 @@ export default function App() {
       <MenuSection onCustomize={customize} onAdd={addFromMenu} />
       <Marquee />
       <Story />
+      <Craft />
+      <Visit />
+      <Footer />
       <CartModal />
       <CheckoutModal />
       <AnimatePresence>
