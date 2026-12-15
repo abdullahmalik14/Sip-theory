@@ -85,7 +85,7 @@ export function CartModal() {
               </div>
             ) : (
               <>
-                <ul className="flex-1 space-y-3 overflow-y-auto px-5 py-4 sm:px-6">
+                <ul className="flex-1 space-y-3 overflow-y-auto no-scrollbar px-5 py-4 sm:px-6">
                   {items.map((item) => (
                     <li key={item.key} className="flex gap-3 rounded-2xl border border-white/10 bg-white/[0.03] p-3">
                       <img

@@ -9,7 +9,7 @@ function Track({ reverse }: { reverse?: boolean }) {
         {loop.map((flavor, index) => (
           <span
             key={`${flavor.id}-${index}`}
-            className="font-display text-[18vw] font-semibold uppercase leading-none tracking-tight md:text-[7.5rem]"
+            className="font-display text-[18vw] font-semibold uppercase leading-none tracking-tight md:text-[7.5rem] lg:text-[9.5rem]"
             style={{
               color: "transparent",
               WebkitTextStroke: `2px ${flavor.accent}`,
@@ -25,7 +25,7 @@ function Track({ reverse }: { reverse?: boolean }) {
 
 export function Marquee() {
   return (
-    <section aria-hidden="true" className="border-y border-white/10 bg-obsidian py-6 sm:py-8">
+    <section aria-hidden="true" className="border-y border-white/10 bg-obsidian py-6 sm:py-8 lg:py-12">
       <Track />
       <div className="mt-2 sm:mt-3">
         <Track reverse />

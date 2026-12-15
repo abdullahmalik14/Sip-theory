@@ -97,7 +97,7 @@ export function CheckoutModal() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 20, scale: 0.98 }}
             transition={{ type: "spring", stiffness: 300, damping: 30 }}
-            className="relative z-10 max-h-[min(90vh,860px)] w-full max-w-lg overflow-y-auto rounded-3xl border border-white/15 bg-[#121214]/95 text-white shadow-2xl backdrop-blur-xl"
+            className="relative z-10 max-h-[min(90vh,860px)] w-full max-w-lg overflow-y-auto no-scrollbar rounded-3xl border border-white/15 bg-[#121214]/95 text-white shadow-2xl backdrop-blur-xl"
           >
             <AnimatePresence mode="wait">
               {order ? (
